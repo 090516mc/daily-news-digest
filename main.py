@@ -30,6 +30,7 @@ RSS_FEEDS = {
     "BBC Tech": "https://feeds.bbci.co.uk/news/technology/rss.xml",
     "CNN Top": "http://rss.cnn.com/rss/cnn_topstories.rss",
     "NPR News": "https://feeds.npr.org/1001/rss.xml",
+    "Xinhua World": "https://english.news.cn/rss/worldrss.xml",
     "Hacker News": "https://hnrss.org/frontpage",
     "TechCrunch": "https://techcrunch.com/feed/",
     "The Verge": "https://www.theverge.com/rss/index.xml",
